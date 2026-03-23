@@ -1,0 +1,2 @@
+scrapling[fetchers]>=0.4.2
+curl_cffi>=0.14.0

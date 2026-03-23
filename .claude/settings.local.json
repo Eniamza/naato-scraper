@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(scrapling install:*)",
+      "Bash(python -m scrapling install)",
+      "Bash(python -c \"from scrapling.fetchers import StealthyFetcher; print\\(''scrapling OK''\\)\")",
+      "Bash(python -c \"from curl_cffi import requests; print\\(''curl_cffi OK''\\)\")",
+      "Bash(npx tsc:*)",
+      "Bash(python scraper.py ill-devote-myself-to-protecting-the-black-knight chapter-9)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\({k:v for k,v in d.items\\(\\) if k!=''''images''''}, indent=2\\)\\); [print\\(f''''  {i[\"\"filename\"\"]}: {len\\(i[\"\"data\"\"]\\)} chars base64''''\\) for i in \\(d.get\\(''''images''''\\) or []\\)[:5]]; print\\(f''''  ... \\({d.get\\(\"\"count\"\",0\\)} total\\)''''\\)\")",
+      "Bash(python:*)"
+    ]
+  }
+}
